@@ -1,0 +1,33 @@
+.main{
+    display:flex;
+    margin: 5px;
+    padding: 50px;
+    gap: 200px;
+}
+.info{
+    display: flex;
+    gap: 30px;
+}
+p{
+    text-align:left;
+
+    margin-left: 30px;
+    
+}
+h3{
+    padding-left: 30px;
+}
+
+.element1{
+    display:flex;
+    gap: 150px;
+}
+body{
+    padding-left: 300px;
+    padding-right: 200px;
+}
+
+
+
+
+
